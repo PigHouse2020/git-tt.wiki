@@ -10,3 +10,5 @@ this page is for tutorial on github
 - 둘 지우기
 
 - 셋 지우기
+
+- 넷 지우기
