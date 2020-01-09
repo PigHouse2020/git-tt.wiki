@@ -6,3 +6,5 @@ this page is for tutorial on github
 - [ ] remote branch 삭제 후 push 하면 다시 생김. 없어진걸 알 수 없는가.
 
 - 하나 지우기
+
+- 둘 지우기
