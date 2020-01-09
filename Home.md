@@ -8,3 +8,5 @@ this page is for tutorial on github
 - 하나지우기
 
 - 둘 지우기
+
+- 셋 지우기
